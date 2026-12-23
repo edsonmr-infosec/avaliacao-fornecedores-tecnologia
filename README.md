@@ -49,8 +49,9 @@ Os dois resultados diferentes estão explicados em [Decisões que tomei](#decis�
 
 - **Uma versão passou em 59 verificações e ainda tinha falhas críticas.** Os testes só confirmavam o que já era esperado. A revisão externa testou situações que ninguém tinha previsto, como informações contraditórias no cadastro.
 - **Uma fórmula colada em um campo de texto era executada pelo Excel.** Agora a ferramenta acusa o problema e suspende o parecer. Ela não consegue impedir a execução.
+- **Parte das fontes não sustentava o que eu atribuía a elas.** Depois de aprovar a ferramenta, conferi 42 afirmações com os documentos originais, e só 28 estavam bem sustentadas. Corrigi as fontes das demais ou deixei claro que eram escolhas do método. Nenhuma pergunta ou cálculo mudou.
 
-As duas situações viraram testes permanentes.
+As duas primeiras viraram testes permanentes.
 
 ## Limites
 
@@ -62,8 +63,8 @@ As duas situações viraram testes permanentes.
 
 O método foi escrito com redação própria e consultou:
 
-- **NIST:** SP 800-161 Rev. 1, SP 1326 e SP 1305, sobre fornecedores; SP 800-30 Rev. 1, sobre riscos; SP 800-34 Rev. 1, sobre contingência.
-- **Brasil:** Lei Geral de Proteção de Dados (Lei 13.709/2018) e Resoluções CD/ANPD 15/2024 e 19/2024.
+- **NIST:** Cybersecurity Framework (CSF) 2.0 e SP 800-53 Rev. 5, sobre segurança e controles; SP 800-161 Rev. 1, SP 1326 e SP 1305, sobre fornecedores; SP 800-30 Rev. 1, sobre riscos; SP 800-34 Rev. 1, sobre contingência.
+- **Brasil:** Lei Geral de Proteção de Dados (Lei 13.709/2018); Resoluções CD/ANPD 15/2024 e 19/2024; guia da ANPD sobre agentes de tratamento e encarregado, versão 2.0; orientação da ANPD sobre comunicação de incidentes.
 
 O uso dessas referências não significa certificação, conformidade ou endosso dos órgãos citados.
 
