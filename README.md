@@ -10,7 +10,7 @@ Esta página mostra o problema, o funcionamento em linhas gerais, um exemplo e c
 
 ## O problema
 
-Em um levantamento do Banco Central com 1.365 instituições, 76% disseram avaliar o prestador antes de contratar. Só 42% disseram avaliar periodicamente o risco cibernético de cada um.
+Em um levantamento do Banco Central com 1.365 instituições, 76% disseram avaliar o prestador antes de contratar. Só 42% disseram avaliar periodicamente os riscos de cada um, especialmente o cibernético.
 
 Os dados são do primeiro semestre de 2026, declarados pelas próprias instituições, e valem para o setor financeiro. Fonte: [Relatório de Estabilidade Financeira, outubro de 2026](https://www.bcb.gov.br/content/publicacoes/ref/202610/RELESTAB202610-refPub.pdf), páginas 86 e 87.
 
