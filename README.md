@@ -16,6 +16,8 @@ Os dados são do primeiro semestre de 2026, declarados pelas próprias institui�
 
 ## Como funciona
 
+![Método em cinco etapas: importância do serviço, perguntas, evidências, parecer (favorável, favorável condicionado, inconclusivo ou desfavorável) e acompanhamento, com volta ao início.](imagens/infografico-metodo.png)
+
 1. **Entender a importância do serviço.** Quanto a empresa depende dele e o que o fornecedor acessa.
 2. **Perguntar na medida certa.** As avaliações têm de 7 a 34 perguntas, conforme o serviço.
 3. **Separar o que o fornecedor diz do que ele comprova.** Responder "sim" não basta.
