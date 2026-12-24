@@ -72,7 +72,7 @@ O uso dessas referências não significa certificação, conformidade ou endosso
 
 ## Como o projeto foi feito
 
-Sou consultor independente em Privacidade e Segurança da Informação e conduzi este projeto em dezembro de 2026, da escolha do problema ao teste final.
+Sou consultor independente em Segurança da Informação, Governança de TI, GRC e Privacidade, com formação em ISO/IEC 27001, NIST CSF, CIS Controls e DPO (LGPD). Conduzi este projeto em dezembro de 2026, da escolha do problema ao teste final.
 
 ### As etapas
 
