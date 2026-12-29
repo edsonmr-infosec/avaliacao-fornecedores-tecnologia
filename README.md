@@ -38,6 +38,22 @@ O fornecedor atende quase tudo, mas duas falhas importam. Ele não testa se cons
 
 A restauração é uma falha confirmada, não uma falta de prova. Já a prova da revisão de acessos é importante, mas não essencial no método. Por isso o parecer não fica inconclusivo.
 
+## Como é a planilha
+
+Telas de uma versão de exibição, preenchida com casos de teste fictícios. Não representam fornecedores reais.
+
+**Parecer:** o resultado de cada avaliação e o motivo principal.
+
+![Tela de parecer com sete avaliações fictícias: favorável, favorável condicionado, inconclusivo, desfavorável e um caso com erro a corrigir, cada uma com o motivo principal.](imagens/planilha-parecer.png)
+
+**Síntese:** indicadores da documentação avaliada, lacunas por risco e gráficos.
+
+![Tela de síntese com indicadores, contagem de pareceres, lacunas por risco e dois gráficos de barras.](imagens/planilha-sintese.png)
+
+**Tratamentos:** condição, responsável e prazo para as lacunas aceitas.
+
+![Tela de tratamentos com oito lacunas fictícias, mostrando tema, risco, tratamento aceito ou recusado, condição, responsável e prazo.](imagens/planilha-tratamentos.png)
+
 ## Como foi testada
 
 | Teste | Resultado |
