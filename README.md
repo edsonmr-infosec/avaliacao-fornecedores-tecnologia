@@ -36,6 +36,8 @@ Três ideias orientam o método:
 
 O fornecedor atende quase tudo, mas duas falhas importam. Ele não testa se consegue recuperar os dados e não comprovou que revisa os acessos da própria equipe. Como aceitou corrigir as duas antes de o serviço começar, o parecer é favorável, com condições.
 
+A restauração é uma falha confirmada, não uma falta de prova. Já a prova da revisão de acessos é importante, mas não essencial no método. Por isso o parecer não fica inconclusivo.
+
 ## Como foi testada
 
 | Teste | Resultado |
